@@ -9,7 +9,8 @@ enr <- do.call(rbind, lapply(split(enr, enr$direction), function(d)
 enr$score <- -log10(enr$p_value)
 enr$label <- vapply(enr$term_name, function(s)
   paste(strwrap(s, 45), collapse = "\n"), character(1))
-
+enr$direction <- factor(enr$direction, levels = c("up", "down"))
+                    
 p <- ggplot(enr, aes(score, reorder(label, score))) +
   geom_segment(aes(x = 0, xend = score, yend = reorder(label, score)),
                colour = "grey60") +
