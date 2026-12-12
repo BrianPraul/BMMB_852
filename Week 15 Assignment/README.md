@@ -27,5 +27,6 @@ As we can see from the lollipop plots, genes relating to cell differentiatiod an
 
 <img width="2926" height="4815" alt="go_heatmap" src="https://github.com/user-attachments/assets/ff19b177-2f7e-4a41-9bd0-b1b1f34b95ea" />
 
-<img width="2700" height="2178" alt="go_lollipop" src="https://github.com/user-attachments/assets/f023a3ac-c74a-46bd-bae8-80a771552105" />
+<img width="2700" height="2178" alt="go_lollipop" src="https://github.com/user-attachments/assets/f7c6ac07-d7d1-4273-b061-4f93423d2229" />
+
 
