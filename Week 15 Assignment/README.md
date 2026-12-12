@@ -23,7 +23,9 @@ When given the counts.csv and design.csv, ```make all``` will do the following:
 3. Make a heatmap of the results. Can be run with ```make heatmap```.
 4. Make a lollipop plot of the results. Can be run with ```make lollipop```.
 
+As we can see from the lollipop plots, genes relating to cell differentiatiod and cell and tissue development were downregulated, while genes related to motility and migration were slightly upregulated. Overall, there were more downregulated functional groups than upregulated.
 
 <img width="2926" height="4815" alt="go_heatmap" src="https://github.com/user-attachments/assets/ff19b177-2f7e-4a41-9bd0-b1b1f34b95ea" />
 
 <img width="2700" height="2178" alt="go_lollipop" src="https://github.com/user-attachments/assets/f023a3ac-c74a-46bd-bae8-80a771552105" />
+
